@@ -1,1 +1,0 @@
-# Atliq_Hardware_sales_analysis
